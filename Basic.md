@@ -32,3 +32,40 @@
 * Python relies on indentation, using whitespace, to define scope; such as the scope of loops, functions and classes. Other programming languages often use curly-brackets for this purpose.
 
 ![image](https://github.com/user-attachments/assets/04b0ca03-68e8-42d4-a13f-3584cb9db652)
+* Python is High Level Language (HLL).
+
+![image](https://github.com/user-attachments/assets/0a955fbd-554a-4166-a91a-bbbf7c126c56)
+![image](https://github.com/user-attachments/assets/6e362803-1037-4ada-b5af-65b5ea1cf04a)
+
+### Install Python & Visual Studio Code
+
+
+![image](https://github.com/user-attachments/assets/6e362803-1037-4ada-b5af-65b5ea1cf04a)
+* Print is the name of function used for output.
+
+### Character Set
+
+![image](https://github.com/user-attachments/assets/649a8eb8-dc8a-4f83-89d6-fd3371e31a58)
+* print("1 sentence", "2 sentence")
+* New line can be done by using print.
+
+### Variables
+![image](https://github.com/user-attachments/assets/6be613a8-7c50-41fe-8b41-c7fed27fb87a)
+* Variables means Can vary
+* name = Dhrupal, name is variable & Dhrupal is value.
+
+![image](https://github.com/user-attachments/assets/7aca6b57-4723-49a2-9bce-eab39daf24b5)
+![image](https://github.com/user-attachments/assets/573379ed-425b-427b-a105-8a7c3e18a256)
+
+![image](https://github.com/user-attachments/assets/38e85f52-7983-4d63-b241-11b74c2e7852)
+
+![image](https://github.com/user-attachments/assets/769cfe6f-9e7c-43e8-b0c3-aca4e7d3fea7)
+* str, int, float are datatypes
+
+![image](https://github.com/user-attachments/assets/f9360cf5-118b-49d2-9681-4ae47a8b211a)
+![image](https://github.com/user-attachments/assets/daadcf8a-b46f-4503-b8db-5a0ec51f2922)
+
+
+
+
+
