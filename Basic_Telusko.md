@@ -125,3 +125,75 @@ We have to specify (r) before the quote to print the same string that is present
 * We right in IDLE - 8 / 2 & enter then it is = 4.0(Float) But if I write 8 // 2 then = 2, only 2 without float.
 * When I want cube or like y³, then we can write 2*2*2 or 2 ** 3.
 * When I divide 10/3, it'll give and as we want with float or without but what if we want modular when we divide like 3*3 = 9 then 10-9 = 1. i.e 10 % 3.
+* To print with ' & ". print('Raj') & print("Raj") are same.
+* Now I want - Raj's laptop, means there is single quote in statement so we use double quote with print, print"Raj's Laptop")
+* Vice Versa - Raj "LAP", means double quote, so now single with print, print('Raj "LAP"')
+* what if we want both - Raj's "LAP", print('navin\'s "LAP"), use slash which character we want to use as text so put slash before that character.
+* 'navin'+'navin' = navinnavin, 3 * 'navin' = navinnavinnavin, print(10 * 'fg') = fgfgfgfgfgfgfgfgfgfg
+* print('c:\docs\navin') = c:\docs
+                            avin  . \n creates new line. What if want proper full sentence. We want raw string, so for that we use raw string which is r.
+*print(r'c:\docs\navin') = c:\docs\navin
+
+### #4 Variables
+
+
+In this lecture we are discussing variable in python:
+Variable: It is a container where we can put our value
+e.g 
+ x=2 [#here](https://www.youtube.com/hashtag/here) x is variable and 2 is value
+ x+3
+ 5
+y=3
+
+Note:If I want to use output of previous operation so we use underscore (_) 
+ _+y
+8  # previous output 5 and y is 3 
+
+Use String as a variable:
+-- Strings in python are surrounded by either single quotation marks, or double quotation marks.
+-- e.g  "shiva" ,'shiva'
+
+Assign String to a Variable:
+-- Assigning a string to a variable is done with the variable name followed by an equal sign and the string:
+name='shiva'
+name
+shiva
+
+Slicing String:
+we can return a range of characters by using the slice syntax.
+Specify the start index and the end index, separated by a colon, to return a part of the string.
+
+-- Get the characters from position 2 to position 5 (not included):
+name='youtube'
+name[2:5]
+ 'utu'
+
+Slice From the Start:
+name[:5] [#from](https://www.youtube.com/hashtag/from) starting to index 5 (exclude)
+ 'youtu'
+
+Slice To the End:
+name[2:] [#from](https://www.youtube.com/hashtag/from) 2nd index to end
+ 'utube'
+
+Negative Indexing:
+
+0    1   2   3    4   5   6   [#positive](https://www.youtube.com/hashtag/positive) indexing
+y    o   u   t    u   b   e
+-7  -6  -5  -4   -3  -2  -1   [#Negative](https://www.youtube.com/hashtag/negative) indexing 
+
+name[-1]
+'e'
+
+ name[:-1]
+ 'youtub'
+name[:]
+ 'youtube'
+ name [:0]
+''
+name[-5:-2]
+'utu' 
+
+Concatenate String:
+ name+ ' telusko'
+ 'youtube telusko'
