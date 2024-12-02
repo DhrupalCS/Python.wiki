@@ -1,9 +1,9 @@
 ### #0
 
-* Python is one of the best programming languages and easy to learn
+* Python is one of the best programming languages and is easy to learn
 * Python is used in Machine Learning, Data Science, Big Data, Web Development, and Scripting.
-* Python is the fastest growing language.
-* This course of python programming  include:
+* Python is the fastest-growing language.
+* This course of python programming includes:
 Basics
 Syntax
 Concepts
@@ -21,7 +21,7 @@ Concepts
 #1
 * Python is the fastest-growing language in terms of:
 * Number of developers using it
-* Number of libraries present in python
+* Number of libraries present in Python
 * Number of companies using it
 * It is used in many areas:
 * Machine Learning
@@ -29,12 +29,12 @@ Concepts
 * Software Development
 * Web Development
 * Python is also known as a general-purpose programming language.
-* Python is a programming language. It is Interpreted, Object- Oriented, High- level language.
+* Python is a programming language. It is Interpreted, Object-oriented, High- level language.
 * -Python supports both procedure-based as well as object-oriented programming.
-* Python is introduced in the year 1989.
-* Python is the easiest language to learn, it is so simple than C, C++ and Java.
-* Companies like Google, Youtube, Dropbox etc are using Python as a main language or a support language.
-* The website known as Reddit is totally written in the python language.
+* Python was introduced in the year 1989.
+* Python is the easiest language to learn, it is so simpler than C, C++, and Java.
+* Companies like Google, YouTube, Dropbox, etc. use Python as a main or support language.
+* The website known as Reddit is totally written in the Python language.
 * Python language was introduced by Guido Van Rossum.
 * Python language has multiple versions:
 * Python 1.0 - January 1994
@@ -42,7 +42,86 @@ Concepts
 * Python 3.0 - December 2008
 * Python 2.0 is still used in the market but we will learn Python 3.0 in this course as it is the latest.
 
-### #3
+### #2
 * Installation
-1. Python from Microsoft or google and give path
-2. To run, test or debug code, we need IDE - Integrated Development Environment. One famous is Py Charm from Jet Beans.
+1. Python from Microsoft or Google and give the path
+2. we need IDE - Integrated Development Environment to run, test, or debug code. One famous is Py Charm from Jet Brains.
+
+### #3
+
+* In this lecture we will learn:
+* How operations are performed in Python language?
+* Different types of Arithmetic operations
+* What are strings?
+* How strings are used in Python?
+* Function in a Python
+* Concatenation and Repetition of Strings
+* New line character and Raw string
+
+#1
+* We will the Python IDLE in this tutorial.
+* The language that the computer understands is Binary Code i.e, 0 and 1.
+* We use a programming language to write code, which is neither a binary language nor English.
+* Programming language has its own protocols and grammar which we use.
+* We will write code in a programming language say Python and then it will convert into a binary format that the computer will understand.
+* We can perform several operations using Python language.
+
+```
+#2
+Starting with operations like Addition, Subtraction, Multiplication, and Division.
+We do addition, subtraction and multiplication with integer values, and then it gives us answers also in integer data type.
+But when performing division with integer values then it gives us an answer in float data type.
+Float stands for Floating Point Representation.
+When we divide two integer values then it might be possible that the answer can in decimal.
+ e.g.,  5/2 = 2.5
+As the interpreter wants to give you an exact answer for the division also, it will return it in float.
+If you want to get only the quotient part or the integer part of the answer and want to neglect the decimal value, it can be done with the help of (//).
+// (double slash) is used for division when you want to return only an integer value in the answer.
+// is also called Integer Division or Floor Division.
+We can multiple operations in a single statement as well.
+We need to follow the proper syntax for the programming language.
+If we apply an operation but do not give operands, then it will give an error.
+ 8+9-        = Error
+We can also apply BODMASS rules of mathematics to perform operations.
+Double asterisks (**) is used to find the power of a number. 
+ number ** power =  2**3 = 2*2*2
+To get the remainder, we use the modulus operator (%). 
+```
+
+```
+#3
+String is a combination of characters like "Youtube", "Camera", "Telusko", "Python", etc., all are strings.
+Whenever we use strings, we need to use double quotes(" ") or single quotes(' ') with it in python.
+If you back-slash(\) to tell the python to ignore the special meaning of that double and single quotes.
+If you use a back-slash before a single or double quotes then the quote is also treated as a simple character. 
+```
+
+```
+#4
+Function is a set of tasks that can be done. We need to call functions. There are several functions in Python like the print() function.
+Round brackets are used with a function to pass a parameter in it.
+We can define our own functions as well. 
+```
+
+```
+#5
+Concatenation is used to combine two things like we can convert two strings into one using concatenation.
+Concatenation is done using the (+) operator.
+e.g., 'navin' + 'navin' 
+
+Repetition is used to print a single value multiple times like we can print a string like "Navin" multiple times.
+Repetition is done using the (*) operator.
+e.g.,  'navin' * 3 
+```
+
+```
+#6
+(\n) has a special meaning in Python. It is used to enter a new line.
+To print the original string or to neglect the meaning of \n, we have to use a Raw String.
+Raw string is a string that returns it as it is without making any changes to it. 
+We have to specify (r) before the quote to print the same string that is present inside the quotes. 
+```
+
+* We right in IDLE - 8 / 2 & enter then it is = 4.0(Float) But if I write 8 // 2 then = 2, only 2 without float.
+* When I want cube or like y³, then we can write 2*2*2 or 2 ** 3.
+* When I divide 10/3, it'll give and as we want with float or without but what if we want modular when we divide like 3*3 = 9 then 10-9 = 1. i.e 10 % 3.
