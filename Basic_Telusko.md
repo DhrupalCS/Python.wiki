@@ -136,9 +136,9 @@ We have to specify (r) before the quote to print the same string that is present
 
 ### #4 Variables
 
-
-In this lecture we are discussing variable in python:
-Variable: It is a container where we can put our value
+* In this lecture we are discussing variable in python:
+* Variable: It is a container where we can put our value
+```
 e.g 
  x=2 [#here](https://www.youtube.com/hashtag/here) x is variable and 2 is value
  x+3
@@ -158,11 +158,13 @@ Assign String to a Variable:
 name='shiva'
 name
 shiva
+```
 
-Slicing String:
-we can return a range of characters by using the slice syntax.
-Specify the start index and the end index, separated by a colon, to return a part of the string.
+* **Slicing String**:
+* we can return a range of characters by using the slice syntax.
+* Specify the start index and the end index, separated by a colon, to return a part of the string.
 
+```
 -- Get the characters from position 2 to position 5 (not included):
 name='youtube'
 name[2:5]
@@ -175,7 +177,8 @@ name[:5] [#from](https://www.youtube.com/hashtag/from) starting to index 5 (excl
 Slice To the End:
 name[2:] [#from](https://www.youtube.com/hashtag/from) 2nd index to end
  'utube'
-
+```
+```
 Negative Indexing:
 
 0    1   2   3    4   5   6   [#positive](https://www.youtube.com/hashtag/positive) indexing
@@ -193,7 +196,76 @@ name[:]
 ''
 name[-5:-2]
 'utu' 
-
+```
+```
 Concatenate String:
  name+ ' telusko'
  'youtube telusko'
+```
+
+* In IDLE, I write x=2 and enter it was stored and then write x and enter it shows value 2 and same for y as well which is 4. Then when I write x+y and enter it'll come 6 i.e 2+4. Now I write 12+y and enter it is 16. now I want last answer and plus x with it then I'll write _+x & enter so it'll consider _ means last and was 16 and + 2 which is x is 18.
+
+![image](https://github.com/user-attachments/assets/7e421aae-3b62-4f8c-ab36-dcf4a581258c)
+
+* Variables with Strings.
+
+![image](https://github.com/user-attachments/assets/98588297-c564-4196-a1bb-a8cf5d753198)
+![image](https://github.com/user-attachments/assets/e38d1e5d-529d-447a-a82e-38ff4b11dc96)
+
+* Length = len(variablename)
+
+### #5 List in Python
+
+* In this lecture we will learn:
+* What is a list in Python?
+* Lists are mutable
+* Creation of a list in Python
+* Methods available with the list
+* Functions performed with a list
+```
+#1
+Lists are used to store multiple items in a single variable.
+We have to use a square bracket [], and in that square bracket, we can store multiple values.
+We can print the list through the variable name.
+Lists are Mutable which means values can be changed in the list.
+We can also get the single value from the list using the index value.
+The index value is 1 less than the size of a list as the index value starts from 0.
+e.g., If the size of the list is 5, then its index value lies in the range of 0 to 4.
+We can fetch only those values from a list that are in the range of index values of it.
+We can also get a sub-list of a list by using the slicing in a list.
+We can also fetch the value from a list through negative numbers similar to strings.
+A list of strings can also be created.
+We can also create a list that can store values of different data types.
+Like it can store integer value, float value, string value etc, in a single list.
+A list of lists can also be created which means a list can also store different lists in it as well.
+```
+```
+#2
+Several operations can also be performed using it and it has many in-built functions and methods to use.
+nums. shows all the functions that are available with the list.
+Ctrl + Space can also be used to show the methods.
+append method is used to add a new value to the end of a list.
+clear will clear the entire list.
+insert method can add a value in between the list at the specified index.
+A particular element can also be deleted through the remove method.
+pop method will also remove the element through the index value and return that deleted element as well.
+If you don't specify the index value in the pop method, it will delete and return the last element from the list.
+del is a command through which you can delete a sub-list or multiple values from a list.
+ del list name[start:end]
+extend method is used to add multiple values or a sub-list in a list.
+sort method is used to get listed in the sorted order.
+ nums.sort()
+```
+```
+#3
+min() function is used to get the minimum value present in a list.
+max() function is used to get the maximum value of a list.
+sum() function returns the sum of all of the values present inside the list.
+```
+* Numbers in List
+
+![image](https://github.com/user-attachments/assets/94de45c6-6b27-4724-bc71-0c7978c8cea3)
+
+
+
+
