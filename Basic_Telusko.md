@@ -360,4 +360,120 @@ Set uses the concept of Hash. Hash is used to improve the performance as it fetc
 Indexing is not supported in sets as it does not follow sequencing.
 Values can not be changed in a set also because index value is not supported.
 ```
+```
+tup=(21,36,25,41)
+tup
+(21, 36, 25, 41)
+tup(1)
+Traceback (most recent call last):
+  File "<pyshell#82>", line 1, in <module>
+    tup(1)
+TypeError: 'tuple' object is not callable
+tup[1]
+36
+//list can be used with square brackets & tuple with rounded
+SyntaxError: invalid syntax
+tup[1]=1
+Traceback (most recent call last):
+  File "<pyshell#85>", line 1, in <module>
+    tup[1]=1
+TypeError: 'tuple' object does not support item assignment
+s=(1,21,3,4,25)
+s
+(1, 21, 3, 4, 25)
+s=(1,2,3,4,5,4,6,5,6)
+s
+(1, 2, 3, 4, 5, 4, 6, 5, 6)
+s = (1,2,3,4,5,4,5)
+s
+(1, 2, 3, 4, 5, 4, 5)
+s={1,2,3,4,5}
+s
+{1, 2, 3, 4, 5}
+s={1,5,8,4,1,2,5}
+s
+{1, 2, 4, 5, 8}
+//curly bracket means set
+SyntaxError: invalid syntax
+//in set indexing is not possible as it changes indexing
+SyntaxError: invalid syntax
+set[1]
+set[1]
+s[1]
+Traceback (most recent call last):
+  File "<pyshell#99>", line 1, in <module>
+    s[1]
+TypeError: 'set' object is not subscriptable
+
+
+```
+
+### #7 Dictionary in Python
+```
+In this lecture we are discussing about Dictionary:
+-- if you want to accessing the data by using key then we are using dictionary
+-- Dictionary uses key and value pair
+key and value  
+in python 
+data={1:'Navin',2:'kiran',4:'Harsh'} # 1 is key and Navin is value and 2 is key and kiran is value and 4 is key and Harsh is value
+```
+```
+property of dictionary:
+-- key must be immutable and unique
+   immutable means we can't change the value
+   unique means we can't repeat the key 
+-- value can be anything
+-- we can access the value by using key 
+-- we can't access the value by using index
+-- we can't access the value by using value
+```
+```
+fetching the value from dictionary
+data[4] # we can access the value by using key here key is 4
+data[3] # you get error because key is not present in dictionary
+```
+```
+get() method:
+-- we can access the value by using get() method
+-- if key is present in dictionary then it will return the value
+-- if key is not present in dictionary then it will return None
+data.get(1) 
+data.get(3) # not get  anything 
+print(data.get(3)) # it will return None
+data.get(1,'Not Found')
+data.get(3,'Not Found')
+```
+```
+use of zip() method:
+-- we can combine the two list by using zip() method
+-- it will return the tuple
+keys = ['Navin','Kiran','Harsh']
+values=['Python','Java','JS']
+```
+```
+use of dict() method:
+-- we can convert the tuple into dictionary by using dict() method
+data=dict(zip(keys,values))
+data['Kiran']
+data['Monika'] # it will give error because key is not present in dictionary
+```
+```
+add the value in dictionary:
+data['Monika']='CS'
+data
+```
+```
+delete the value from dictionary:
+del data['Harsh']
+```
+```
+Nested Dictionary:
+-- we can store the dictionary inside the dictionary
+prog={'JS':'Atom','CS':'VS','Python':['Pycharm','Sublime'],'Java':{'JSE':'Netbeans','JEE':'Eclipse'}}
+prog
+prog['JS']
+prog['python'][1]
+prog['Java']
+prog['Java']['JEE']
+```
 
