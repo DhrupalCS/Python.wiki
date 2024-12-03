@@ -266,6 +266,98 @@ sum() function returns the sum of all of the values present inside the list.
 
 ![image](https://github.com/user-attachments/assets/94de45c6-6b27-4724-bc71-0c7978c8cea3)
 
+* Strings in List
+```
+names = ['Chirag','Dhrupal','Shah']
+names
+['Chirag', 'Dhrupal', 'Shah']
+values = [9.5,'Chirag',25]
+mil=[nums,names]
+mil
+[[25, 12, 36, 95, 14], ['Chirag', 'Dhrupal', 'Shah']]
+nums.append[45]
+Traceback (most recent call last):
+  File "<pyshell#57>", line 1, in <module>
+    nums.append[45]
+TypeError: 'builtin_function_or_method' object is not subscriptable
+nums.insert(2,77)
+nums.remove(14)
+nums
+[25, 12, 77, 36, 95]
+nums.insert(3,10)
+nums
+[25, 12, 77, 10, 36, 95]
+//it means (3,10), where 3 means third position & 10 is where it will be on that position
+SyntaxError: invalid syntax
+nums.pop(1)
+12
+nums
+[25, 77, 10, 36, 95]
+//pop will remove that index number digit
+SyntaxError: invalid syntax
+nums.pop()
+95
+nums
+[25, 77, 10, 36]
+means when i dont write anything in pop then it will remove the last one.
+SyntaxError: invalid syntax
+del nums [2:]
+nums
+[25, 77]
+when we want to dele multiple then use this
+SyntaxError: invalid syntax
+nums.extend([12,15,14,18])
+nums
+[25, 77, 12, 15, 14, 18]
+//To add multiple
+SyntaxError: invalid syntax
+min(nums)
+12
+max(nums)
+77
+nums.sort()
+nums
+[12, 14, 15, 18, 25, 77]
+```
 
+### #6 Tuple & Set
 
+* In this lecture we will learn:
+* What are Tuples in Python
+* Tuples re immutable
+* Methods used with tuples
+* When to use tuples over lists?
+* What are Sets in Python?
+* Properties of Sets
+```
+#1
+Tuples:-
+Tuple is almost similar to a list in which we can store multiple values.
+Tuples are Immutable and we can change values in them.
+To define a tuple, () round brackets are used.
+We can fetch the values from a tuple using the index value that can be given in a square bracket.
+Tuple will give an error when you tried to change a value in it.
+```
+```
+#2
+count method is used to count the occurrences of an element in a tuple. It counts the number of times that an element is present in a tuple.
+e.g., If an element of value 5 is present two times in a tuple, then the count method returns 2.
+```
+```
+#3
+We can use tuples when we want a list of multiple values but we do not want to change it.
+Iteration in the tuple is faster than the list.
+```
+```
+#4
+Sets:-
+Set is a collection of unique elements.
+To define the set, we use the {} curly brackets.
+Set never follows the sequence.
+When we print the set, then the sequence of values in output will be different from the sequence of input.
+Duplicate values present in a set will be printed only once in an output.
+Set uses the concept of Hash. Hash is used to improve the performance as it fetches the values as fast as possible.
+Indexing is not supported in sets as it does not follow sequencing.
+Values can not be changed in a set also because index value is not supported.
+```
 
