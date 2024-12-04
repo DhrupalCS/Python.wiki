@@ -857,8 +857,148 @@ True
 
 ![image](https://github.com/user-attachments/assets/b9977a93-8378-4f24-8c04-7b1ac28ba4c5)
 
+* **Sequence**
+
+```
+it (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> lst=[1,2,3]
+>>> type(lst)
+<class 'list'>
+>>> s={1,2,3}
+>>> type(s)
+<class 'set'>
+>>> t=(1,2,3)
+>>> type(t)
+<class 'tuple'>
+>>> st="abc"
+>>> type(st)
+<class 'str'>
+>>> range(10)
+range(0, 10)
+>>> list(range(20))
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+>>> list(range(15))
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+>>> list(range(3,15,3))
+[3, 6, 9, 12]
+>>> type(range(1))
+<class 'range'>
 ```
 
+* **Dictionary**
+* In the dictionary, all the keys should be unique.
+* you have to use curly brackets now why curly brackets because keys should not repeat and what doesn't repeat set and set uses curly brackets so it makes more sense here.
+```
+ d={'a':'1','b':'2','c':'3'}
+>>> d
+{'a': '1', 'b': '2', 'c': '3'}
+>>> d.keys()
+dict_keys(['a', 'b', 'c'])
+>>> d.values()
+dict_values(['1', '2', '3'])
+>>> d['a']
+'1'
+>>> d.get('b')
+'2'
+```
 
+### #11 Operators
 
+* In this lecture we will learn:
+* Different types of operators in Python
+* Use of different operators
+* Operation performed between different operators
+* Logical operators and their uses
+```
+#1
+Types of operators in Python:
+1. Arithmetic operators
+2. Assignment operators
+3. Relational operators
+4. Logical operators
+5. Unary operators
+Arithmetic operators are used to perform mathematical operations like addition, subtraction, multiplication, division, etc.
+Assignment operation is performed with the help of equal to(=), in which we can assign a value to the variable.
+We can also do the assignment by short-hand which means performing an arithmetic operation and then assigning the value both at the same time.
+We can also assign the values in one line for two variables.
+ a,b = 5,6
+Unary operator takes a single operand in an expression or a statement.
+Comparison can be performed with the help of relational operators.
+Comparison operators return a boolean value or True or False.
+```
+```
+#2
+If you want to combine two or more conditions and then check the relation between them, then logical operators are used.
+Logical operators include And, Or and Not.
+Logical operators follow the truth table for And,  Or, and Not operators.
+And the operator returns True when both conditions are true otherwise returns False. 
+Or the operator returns True when any of the conditions or both the conditions are True otherwise it returns False.
+Not the operator reverses the value of the output.
 
+* **Arithmetic**
+```
+#Arithmetic
+>>> x=2
+>>> y=3
+>>> x+y
+5
+>>> x-y
+-1
+>>> x*y
+6
+>>> x/y
+0.6666666666666666
+```
+
+* **Assignment**
+```
+#Assignment
+>>> x=x+2
+>>> x
+6
+>>> x+=2
+>>> x
+8
+>>> x*=3
+>>> x
+24
+>>> a,b=5,6
+>>> a
+5
+>>> b
+6
+```
+
+* **Unary**
+```
+#Unary
+>>> n=7
+>>> n
+7
+>>> -n
+-7
+>>> n=-n
+>>> n
+-7
+```
+
+* **Relational**
+```
+#Realtional
+>>> a<b
+True
+>>> a>b
+False
+>>> a==b
+False
+>>> a=6
+>>> a==b
+True
+>>> a>=b
+True
+>>> a<=b
+True
+>>> a!=b
+False
+```
