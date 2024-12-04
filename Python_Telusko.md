@@ -224,6 +224,7 @@ Concatenate String:
 * Functions performed with a list
 ```
 #1
+List is a collection of elements.
 Lists are used to store multiple items in a single variable.
 We have to use a square bracket [], and in that square bracket, we can store multiple values.
 We can print the list through the variable name.
@@ -353,12 +354,25 @@ Iteration in the tuple is faster than the list.
 Sets:-
 Set is a collection of unique elements.
 To define the set, we use the {} curly brackets.
-Set never follows the sequence.
+Set never follows the sequence or doesn't maintain the sequence.
 When we print the set, then the sequence of values in output will be different from the sequence of input.
 Duplicate values present in a set will be printed only once in an output.
 Set uses the concept of Hash. Hash is used to improve the performance as it fetches the values as fast as possible.
 Indexing is not supported in sets as it does not follow sequencing.
 Values can not be changed in a set also because index value is not supported.
+```
+```
+Set is the collection of non repeated elements while list is the collection of any type of element and any number of times.
+Set is define by { }
+List is define by [ ]
+Differences
+Set: no order,immutable,flower braces,no duplicates allowed
+List:order,muttable,closed braces
+```
+```
+1. Set is collection of objects which is shows in curly brackets{} wher list shows in square brackets[]
+2. Set is collection of objects where repeation of objects is not allowed but in list repeation of objects is allowed.
+3. In set indexing and slicing operation not applied bcz in set sequence is not defined but list performs indexing and slicing.
 ```
 ```
 tup=(21,36,25,41)
@@ -408,7 +422,7 @@ TypeError: 'set' object is not subscriptable
 
 ```
 
-### #7 Dictionary in Python
+### Dictionary in Python
 ```
 In this lecture we are discussing about Dictionary:
 -- if you want to accessing the data by using key then we are using dictionary
@@ -477,3 +491,306 @@ prog['Java']
 prog['Java']['JEE']
 ```
 
+```
+
+data={1:'Chirag',2:'Shah',4:'Dhrupal'}
+data
+{1: 'Chirag', 2: 'Shah', 4: 'Dhrupal'}
+data[4]
+'Dhrupal'
+data[3]
+Traceback (most recent call last):
+  File "<pyshell#103>", line 1, in <module>
+    data[3]
+KeyError: 3
+data.get(2)
+'Shah'
+data.get(3)
+// No error with get method
+SyntaxError: invalid syntax
+print(data.get(3))
+None
+data.get(1,'NA')
+'Chirag'
+data.get(3,'NA')
+'NA'
+// merge 2 dictionary
+SyntaxError: invalid syntax
+keys = ['a','b','c']
+values = ['1','2','3']
+data=dict(zip(keys,values))
+data
+{'a': '1', 'b': '2', 'c': '3'}
+// add data into existing dictionary
+SyntaxError: invalid syntax
+data['a']
+'1'
+data['d']='5'
+data
+{'a': '1', 'b': '2', 'c': '3', 'd': '5'}
+del data['4']
+Traceback (most recent call last):
+  File "<pyshell#119>", line 1, in <module>
+    del data['4']
+KeyError: '4'
+del data['3']
+Traceback (most recent call last):
+  File "<pyshell#120>", line 1, in <module>
+    del data['3']
+KeyError: '3'
+del data['a']
+data
+{'b': '2', 'c': '3', 'd': '5'}
+
+```
+```
+// crating dictionaries with list in it.
+SyntaxError: invalid syntax
+prog={'js':'a','cs':'b','python':['c','d'],'java':{'jse':'netbeans','jee':'eclipse'}}
+prog
+{'js': 'a', 'cs': 'b', 'python': ['c', 'd'], 'java': {'jse': 'netbeans', 'jee': 'eclipse'}}
+prog[python]
+Traceback (most recent call last):
+  File "<pyshell#127>", line 1, in <module>
+    prog[python]
+NameError: name 'python' is not defined
+prog['python']
+['c', 'd']
+prog['python'][1]
+'d'
+prog['java']
+{'jse': 'netbeans', 'jee': 'eclipse'}
+prog['java']['jee']
+'eclipse'
+```
+### #7 Set Path & Help
+
+```
+In this lecture we are discussing how to set path in window and use of help() function in python:
+ 
+-- in previous lecture we are using idle
+-- Now we are using cmd
+if you want to work on cmd 
+in cmd python # check python is installed or not
+in cmd python --version # check version of python
+
+get path of python :
+basically python is installed in c drive
+so path of python is c:\python27 or c:\python34 
+or 
+go to users folder
+then go to appdata
+then go to local
+then go to program
+then go to python
+then go to python34
+then go to python.exe
+then copy the path of python.exe
+then paste it in environment variable
+path of python is c:\users\appdata\local\program\python\python34
+
+temporary path set using cmd:
+step 1: open cmd
+step 2: set path=c:\users\appdata\local\program\python\python34 
+step 3: python # check python is installed or not
+
+permanent path set using cmd:
+set path of python in environment variable
+step 1: right click on my computer
+step 2: click on properties
+step 3: click on advance system setting
+step 4: click on environment variable
+step 5: click on path
+step 6: click on edit
+step 7: click on new
+step 8: paste the path of python
+step 9: click on ok
+
+restart your cmd
+and type python 
+it working 
+if not working then restart your pc
+and type python
+
+in python we have help function  using that we can get help of any function:
+help()
+ topics # it will show all the topics
+ modules # it will show all the modules
+ keywords # it will show all the keywords
+```
+* Open python 3.2 shell & it will open kind of cmd of python, you can write help(), enter and then write topics enter, then can select any keyword for which yo're looking for help. write quit to leave help.
+
+
+### #8 Python Editor | Sublime Text(Sublime as Python Editor
+
+* In this lecture we will learn:
+* What is Sublime text?
+* Why use Sublime editor?
+* Steps to run code in Sublime Editor
+```
+#1
+Sublime is a light-weighted python editor where we write our python codes.
+We can also use the free version of sublime.
+Sublime is a lightweight, cross-platform code editor.
+It is fast, easy to use and also supports community support.
+```
+```
+#2
+Steps to run the Python code in Sublime:-
+
+Step 1: Download the latest Sublime Editor as per your operating system.
+Step 2: Do the setup and install the sublime.
+Step 3: After installing it, Open the Editor.
+Step 4: Write the code and save it.
+Step 5: Go to the Tools option, and then build System and select the language "Python".
+Step 6: Run the code by using the Ctrl + V.
+Step 7: Desired output will be printed
+```
+
+### #9 More on Variables
+
+* In this lecture we will learn:
+* Variables in Python
+* Memory area of variables in Python
+* How to get the address of a variable?
+* Garbage collection
+* Data types in Python
+```
+#1
+Every variable has its address.
+In Python, the id() function is used to get the address of a variable.
+We can also assign the value of one variable to any other variable.
+In python, whenever you create multiple variables and if they have the same data then they will point towards the same box or same memory area.
+Everything is an object in Python.
+Variables are also known as tags as we tag the value with a variable.
+If the same variable store multiple values, then that variable will point towards the new memory area where the new value is get stored.
+```
+```
+#2
+If there is any data present in the memory that is not referenced by any variable, then that will be removed from the memory by the Garbage collector.
+```
+```
+#3
+The value of variables can be changed but the value of the constant remains the same.
+In python, we represent constants through capital letters.
+type() function is used to get the data type of value of a variable.
+Besides in-built data types, we can also create our own types.
+```
+
+### #10 Data Types in Python
+
+* In this lecture we are discussing about DataTypes in Python:
+* -- why it is important?
+* -- how to use it ?
+```
+Python has several built-in data types. Here are some of the most common ones:
+
+i) NoneType: This is a special data type that represents the absence of a value. It is similar to null in other languages.
+ii) Numbers: These can be integers, floating-point numbers, or complex numbers.
+iii) Booleans: These are values that represent True or False.
+iv) Lists: These are ordered collections of objects, enclosed in square brackets.
+v) Tuples: These are similar to lists, but are immutable (i.e., their contents cannot be changed), and are enclosed in parentheses.
+vi) Sets: These are unordered collections of unique elements, enclosed in curly braces.
+vii) Strings: These are sequences of characters, enclosed in single or double quotes.
+viii) Ranges: These are immutable sequences of numbers, and are commonly used to iterate over a sequence of numbers in a for loop.
+ix) Dictionaries: These are collections of key-value pairs, enclosed in curly braces.
+ ```
+```
+i)None Type
+a=None
+type(a)
+```
+```
+ii)Numbers
+int: if you want to assign a integer value to a variable 
+a=5
+type(a)
+
+float: if you want to assign a float value to a variable 
+num =2.5 
+type(num) 
+
+complex: if you want to assign a complex value to a variable
+num =2+9j 
+type(num)
+
+type conversion:  if you want to convert one data type to another data type 
+a=5.6
+b=int(a) 
+type(b) # output : int
+k=float(b) 
+type(k) # output : float
+c=complex(4,5)
+type(c) # output : complex
+```
+```
+iii)boolean: if you want to assign a variable with a boolean value
+a= True
+type(a)  # output : bool
+bool=3 less then5 
+True 
+type(bool)
+ 
+Sequence data types : if you want to assign a variable with multiple values 
+List, Tuple, Set, String, Range.
+```
+```
+iv) List  if you want to assign a variable with multiple values and you want to change the values 
+-- In Python, a list is a collection of ordered and mutable elements enclosed
+in square brackets. Lists are one of the most commonly used data structures in 
+Python because of their versatility and flexibility.
+
+lst=[25,36,45,12]
+type(lst) # output : list
+```
+```
+v) Tuple:  if you want to assign a variable with multiple values and you donot want to change the values make immutable 
+-- In Python, a tuple is a collection of ordered and immutable elements enclosed in parentheses. 
+Tuples are similar to lists, but they cannot be modified once they are created, which makes them 
+useful for storing data that should not be changed during the program's execution.
+
+t=(25,36,45,12,7)
+type(t) # output : tuple
+```
+```
+vi) Set:  if you want to assign a variable with multiple values and you donot want to change the values and you donot want to duplicate values 
+-- In Python, a set is an unordered collection of unique elements enclosed in curly braces.
+Sets are useful for storing data that should not contain duplicates, such as a list of
+users on a website.
+
+s={25,36,45,12,25,36}
+type(s) # output : set
+[#output](https://www.youtube.com/hashtag/output): {36, 12, 45, 25}
+```
+```
+vii) String: if you want to assign sequence of characters to a variable
+-- In Python, a string is a sequence of characters enclosed in single or double quotes.
+Strings are immutable, which means that they cannot be modified once they are created.
+
+str = "hello"
+type(str) # output : str
+
+we are not talk about char data type in python
+st='a' # every character is a string in python
+
+viii) Range: if you want to assign a variable with multiple values and you don't want to change the values and you want to generate a sequence of numbers
+-- In Python, a range is a sequence of numbers that is immutable and iterable.
+Ranges are commonly used to iterate over a sequence of numbers in a for loop.
+
+range(10) # range data type
+type(range(10))  # output : range 
+list(range(2,10,2)) # output : [2, 4, 6, 8]
+```
+```
+ix) Dictionary:  if you want to assign a variable with multiple values and you donot want to change the values and you want to assign a key to each value 
+-- In Python, a dictionary is a collection of key-value pairs enclosed in curly braces.
+
+d={1:'a',2:'b',3:'c'}
+type(d)
+
+d1={'navin':'samsung','rahul':'iphone','kiran':'oneplus'} 
+d1.values() # output : dict_values(['samsung', 'iphone', 'oneplus'])
+d1.keys() # output : dict_keys(['navin', 'rahul', 'kiran'])
+d['rahul'] [#output](https://www.youtube.com/hashtag/output) : 'iphone'
+d1.get('kiran') [#output](https://www.youtube.com/hashtag/output) : 'oneplus'
+```
