@@ -685,6 +685,8 @@ Besides in-built data types, we can also create our own types.
 ```
 Python has several built-in data types. Here are some of the most common ones:
 
+![image](https://github.com/user-attachments/assets/863549e4-0606-4795-b25b-687c2d4712bc)
+
 i) NoneType: This is a special data type that represents the absence of a value. It is similar to null in other languages.
 ii) Numbers: These can be integers, floating-point numbers, or complex numbers.
 iii) Booleans: These are values that represent True or False.
@@ -794,3 +796,69 @@ d1.keys() # output : dict_keys(['navin', 'rahul', 'kiran'])
 d['rahul'] [#output](https://www.youtube.com/hashtag/output) : 'iphone'
 d1.get('kiran') [#output](https://www.youtube.com/hashtag/output) : 'oneplus'
 ```
+* **Numeric**
+
+![image](https://github.com/user-attachments/assets/3d9046d2-0f56-4c94-9c9e-937766271d34)
+
+```
+>>> num=2.5
+>>> type(num)
+<class 'float'>
+>>> num=5
+>>> type(num)
+<class 'int'>
+>>> num=6+9j
+>>> type(num)
+<class 'complex'>
+>>> a=5.6
+>>> b=int(a)
+>>> type(b)
+<class 'int'>
+>>> b
+5
+>>> k=float(b)
+>>> k
+5.0
+>>> k=6
+>>> c=complex(b,k)
+>>> c
+(5+6j)
+>>> c=complex(k)
+>>> c
+(6+0j)
+>>> c=complex(b)
+>>> c
+(5+0j)
+>>> a=7
+>>> c=complex(a,b,k)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: complex() takes at most 2 arguments (3 given)
+
+>>> b=5
+>>> k=6
+>>> b<k
+True
+>>> bool = b<k
+>>> bool
+True
+>>> type(bool)
+<class 'bool'>
+>>> b=5
+>>> k=6
+>>> b<k
+True
+>>> bool = b<k
+>>> bool
+True
+>>> type(bool)
+<class 'bool'>
+```
+
+![image](https://github.com/user-attachments/assets/b9977a93-8378-4f24-8c04-7b1ac28ba4c5)
+
+```
+
+
+
+
