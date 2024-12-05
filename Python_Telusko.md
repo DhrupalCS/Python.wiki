@@ -935,6 +935,7 @@ Logical operators follow the truth table for And,  Or, and Not operators.
 And the operator returns True when both conditions are true otherwise returns False. 
 Or the operator returns True when any of the conditions or both the conditions are True otherwise it returns False.
 Not the operator reverses the value of the output.
+```
 
 * **Arithmetic**
 ```
@@ -1180,4 +1181,76 @@ e.g
 ```
 
 ![image](https://github.com/user-attachments/assets/82ea92a8-7b7d-419a-a118-a982f05dd9b9)
+![image](https://github.com/user-attachments/assets/ed50da50-ca8d-4399-b5bf-735459e5c9a9)
+
+
+### #13 IDLE Previous Command | Clear Screen
+
+* In this lecture we are configure our idle:
+```
+-- we want to previous and next history
+-- for that we can configure our idle 
+
+just like in cmd suppose you use:
+-- ipconfig , start , mkdir, help and many more command 
+and you want to use previous command or next command:
+for that 
+-- you can use up arrow key and down arrow key
+
+just like that we can configure our idle:
+
+Step 1: open options 
+step 2: open configure idle 
+step 3: open keys 
+step 4: scroll and go to history-previous and history-next
+step 5: just click on get new keys for selection 
+step 6: select up and down arrow key for history-previous and history-next
+step 7: click on ok and close the idle 
+
+now you can use up and down arrow key for previous and next command
+```
+
+### #14 Python BitWise Operators
+
+* In this lecture we will learn:
+* What are Bitwise operators in Python?
+* Different types of bitwise operators
+* How operations performed on bits
+* Implementation of bitwise operations
+
+```
+#1
+In bitwise operations, the integers are first converted into binary and then operations are performed by bitwise operators on each bit or corresponding pair of bits.
+The result is returned in decimal format by the bitwise operators.
+There are six types of binary operators:-
+1. Complement (~)
+2. And (&)
+3. Or (|)
+4. XOR (^)
+5. Left Shift 
+6. Right Shift 
+```
+```
+#2
+Complement operator is also known as tilde(~) operator.
+Complement simply do the reverse of binary form. If a bit is 0 then it makes it 1 and vice-versa.
+Reverse of each bit of a number returns the 1's complement.
+We can store only positive numbers in our system and that's why we find the 2's complement of each negative number.
+ 2's complement = 1's complement +1
+```
+```
+#3
+-AND operator will return true if both the conditions are true while the OR operator will return true if at least one condition is true.
+```
+```
+#4
+XOR operator will return 1 or true when there is an odd number of 1 bit present in operations and if there is an even number of 1, then it will return 0.
+```
+```
+#5
+Leftshift operator shift bits on the left-hand side. The right-shift operator shifts bits on the right-hand side.
+Leftshift add the bits while the right-side removes the bits.
+```
+
+![image](https://github.com/user-attachments/assets/fc20aad0-5cc5-4c48-a83b-daf1f59bc47e)
 
