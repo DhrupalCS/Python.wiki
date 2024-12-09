@@ -1254,3 +1254,236 @@ Leftshift add the bits while the right-side removes the bits.
 
 ![image](https://github.com/user-attachments/assets/fc20aad0-5cc5-4c48-a83b-daf1f59bc47e)
 
+```
+~12
+-13
+>>> ~15
+-16
+>>> 16
+16
+>>> 12&13
+12
+>>> 12or13
+  File "<python-input-82>", line 1
+    12or13
+     ^
+SyntaxError: invalid decimal literal
+>>> 12|13
+13
+>>> 25 & 30
+24
+>>> #Compliment ~
+>>> ~12
+-13
+>>> ~15
+-16
+>>> #AND
+>>> 12&13
+12
+>>> 25&30
+24
+>>> #OR |
+>>> 12|13
+13
+>>> #XOR ^
+>>> 12^13
+1
+>>> 25^30
+7
+>>> #LeftShift
+>>> 10<<2
+40
+>>>
+>>>  #inleft 10=1010and add 2 (Zero) so 101000
+>>> 10>>2
+2
+>>> #RightShift >>
+>>> 10>>2
+2
+>>> #inright 10=1010and remove 2 digit so 10
+```
+
+### #15 Import Math Functions 
+
+* In this lecture we are discussing about math function: 
+* -- math module in Python provides a wide range of mathematical functions.
+* -- math module is a built-in module in Python.
+* -- math module is used to perform mathematical operations.
+* -- math module is used to perform mathematical operations like square root, power, floor, ceil, etc. 
+
+```
+-- for using math module we have to import it first 
+import math
+-- then we can use math module function like math.sqrt(25) 
+or
+-- we can use alias name like m=math then we can use m. 
+ m.sqrt(25) if we import math as m
+or 
+-- we can import only required function like from math import sqrt,pow
+sqrt(25)
+pow(2,3)
+```
+```
+Here are some of the most commonly used ones methods of math module:
+
+math.sqrt(x): Returns the square root of x.
+math.pow(x, y): Returns x raised to the power y.
+math.ceil(x): Returns the smallest integer greater than or equal to x.
+math.floor(x): Returns the largest integer less than or equal to x.
+math.exp(x): Returns the exponential value of x.
+math.log(x[, base]): Returns the natural logarithm (base e) of x or the logarithm of x with the specified base.
+math.sin(x), math.cos(x), math.tan(x): Returns the trigonometric sine, cosine, or tangent of x, respectively.
+```
+```
+Here are some of the most commonly used ones attributes(constant) of math module:
+
+math.pi: Returns the value of pi.
+math.e: Returns the value of e.
+math.inf: Returns a floating point positive infinity.
+math.nan: Returns a floating point “not a number” (NaN) value.
+
+using help function we can get all the information about math module
+help(math)
+```
+
+```
+ sprt(25)
+Traceback (most recent call last):
+  File "<python-input-104>", line 1, in <module>
+    sprt(25)
+    ^^^^
+NameError: name 'sprt' is not defined
+>>> #need to import file
+>>> import math
+>>> x=math.sqrt(25)
+>>> x
+5.0
+>>> x=math.sqrt(15)
+>>> x
+3.872983346207417
+>>> print(math.floor(2.9))
+2
+>>> print(math.ceil(2.9))
+3
+>>> 3**2
+9
+>>> print(math.power(3,2))
+Traceback (most recent call last):
+  File "<python-input-114>", line 1, in <module>
+    print(math.power(3,2))
+          ^^^^^^^^^^
+AttributeError: module 'math' has no attribute 'power'
+>>> print(math.pow(3,2))
+9.0
+>>> print(math.pi)
+3.141592653589793
+>>> print(math.e)
+2.718281828459045
+>>> import math as m
+>>> math.sqrt(25)
+5.0
+>>> m.sqrt(25)
+5.0
+```
+```
+math.sqrt(25)
+Traceback (most recent call last):
+  File "<python-input-0>", line 1, in <module>
+    math.sqrt(25)
+    ^^^^
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+>>> from math import sqrt,pow
+>>> pow(4,5)
+1024.0
+>>> sqrt(64)
+8.0
+```
+
+### #16 Working with PyCharm | Run | Debug | Trace | py file
+
+* In this lecture we are discussing:
+* #1 how to save file instead of running in idle console
+* #2 how to run the file in terminal or command prompt 
+* #3 use of pychram to run the code
+* #4 how to debug the code in pycharm
+
+
+* -- idle is interactive console 
+* -- when you work on project you are not using console 
+* -- you need to write on a file 
+```
+#1 how to save file instead of running in idle console
+-- open idle
+-- write the code
+-- save the file e.g main.py , navin.py 
+-- for python we have file extension with .py 
+-- you can save the file anywhere
+```
+```
+#2 how to run the file in terminal or command prompt or in idle using run button
+a) using run button in idle
+-- before runnig the code you need to save  
+-- then you can run the code 
+-- using run button which are available in idle 
+
+b) using terminal or command prompt
+-- navigate to folder where you have saved the file 
+-- in terminal or command prompt 
+write  python  file name
+e.g python main.py
+e.g python navin.py
+
+----------
+print("Hello") 
+x=5 
+y=6
+z=x+y
+print(z) 
+
+save the file 
+run the file
+---------------
+```
+```
+#3 use of pychram to run the code
+-- you can use ide like pycharm:
+
+-- first time 
+-- click on create new project 
+-- give the name of the project
+
+-- then
+click on create
+click on create new file
+give name MyCode 
+write the code inside the file
+------------
+x=5
+y=6
+z=x+y
+print(z)
+--------------
+save the file
+go to run directly in pycharm 
+click on run
+```
+```
+#4 how to debug the code in pycharm
+you can debug the code 
+add breakpoint
+go to run 
+click on debug 
+click on step over or f8 key
+
+you can see the value of x,y,z in debug mode
+```
+* Run file from CMD
+```
+C:\Users\Admin>D:
+D:\>cd _Study
+D:\_Study>cd Python
+D:\_Study\Python>python main.py
+Hello
+D:\_Study\Python>
+```
+
