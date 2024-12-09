@@ -1601,19 +1601,6 @@ x=input("Enter first number: ");
 a=int(x);
 the input entered by the user is converted to an integer using the int() function in this example.
 ```
-```
-x=input("1= ")
-a=int(x)
-y=input("2= ")
-b=int(y)
-z=a+b
-print(z)
-```
-
-* **Output**
-
-![image](https://github.com/user-attachments/assets/1c81b318-600e-4122-872b-b617d3b5621c)
-
 
 #4 when to use index value 
 -- If you want to get a single character from the user, we can use the input() function and index the result.
@@ -1658,4 +1645,88 @@ Note: Mycode is count as 0th argument
       9 is count as 1st argument
       5 is count as 2nd argument
 ```
+```
+x=input("1= ")
+y=input("2= ")
+z=x+y
+print(z)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/bcd0ceca-0042-4062-becc-fddf2375260e)
+```
+
+
+```
+x=input("1= ")
+a=int(x)
+y=input("2= ")
+b=int(y)
+z=a+b
+print(z)
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/1c81b318-600e-4122-872b-b617d3b5621c)
+
+```
+x=int(input("1= "))
+y=int(input("2= "))
+z=x+y
+print(z)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/06f001d2-3d83-41f8-911e-999deae32f74)
+
+```
+ch= input("char = ")
+print(ch)
+```
+* **Output** (Multiple(Called String &S ingle)
+![image](https://github.com/user-attachments/assets/34023461-b91f-4440-9f77-cd0a1c63ed72)
+* &
+![image](https://github.com/user-attachments/assets/5106df2e-e45b-4031-9a29-546fb7251776)
+
+* What if we want single char
+```
+ch= input("char = ")
+print(ch[0])
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/f9b64767-ec90-4813-92f8-b32100cf734d)
+
+```
+ch= input("char = ")
+print(ch[1])
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/f5f01a68-c0a6-481b-b9c9-d66e7bac1166)
+
+```
+ch= input("char = ")[0]
+print(ch)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/8c4a8f97-5e8a-4db3-a2d0-7e87a4c96af6)
+
+```
+ch= eval(input('val'))
+print(ch)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/dae5e701-37c9-4991-95cb-ab81d43d4721)
+
+
+
+
+
+
+
+
 
