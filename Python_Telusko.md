@@ -1722,6 +1722,31 @@ print(ch)
 
 ![image](https://github.com/user-attachments/assets/dae5e701-37c9-4991-95cb-ab81d43d4721)
 
+* For cmd output
+```
+x=int(input("1= "))
+y=int(input("2= "))
+z=x+y
+print(z)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/09163c63-ba75-4f4b-9554-ae795dcaf942)
+
+```
+import sys
+
+x=int(sys.argv[1])
+y=int(sys.argv[2])
+z=x+y
+print(z)
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/a15ddf32-e756-4e21-b1ea-fd5a88fa1111)
+
+
+
 
 
 
