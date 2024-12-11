@@ -1746,11 +1746,157 @@ print(z)
 ![image](https://github.com/user-attachments/assets/a15ddf32-e756-4e21-b1ea-fd5a88fa1111)
 
 
+### #19 If Elif Else Statement
 
+* In this lecture we will learn:
+* Different units of a CPU
+* Conditional statements in Python
+* If and Else statements
+* Execution of conditional blocks
+* What is Indentation in Python?
+* Nested if and else statements
+* if, elif and else statements
 
+```
+#1
+CPU has three parts: CU (Control Unit), ALU ( Arithmetic Logic Unit) and MU ( Memory unit).
+MU is used to store variables and data.
+ALU has two parts:
+1. AU - Arithmetic Unit ( it performs mathematical calculations)
+2. LU - Logical Unit ( it makes a computer think something)
+```
+```
+#2
+If statement:-
+In programming, we have to apply conditions as per the logic of the code. In python, conditions can be applied through the if keyword.
+Use of the if keyword specifies the flow of execution of the code.
+Based on the condition of the problem statement, if keyword helps to decide which set of statements should be executed.
+Syntax:-
+ if (condition):
+  statement;
+The statements of the if block will be executed only when the condition of the if statement is true. If the condition is false then it will skip the execution of statements present inside the if block.
+If consists of a block where you can write multiple statements. In python, it is also known as Suite.
+```
+```
+#2
+Indentation:-
+In Python, we have to follow certain indentations that specify the conditions that are present inside a certain block.
+Indentation simply means a certain number of spaces at the beginning of a code line.
+Indentation increases the readability of the code.
+```
+```
+#3
+Else block:-
+We can also use multiple if blocks in a code.
+Multiple uses of the if block decrease the efficiency of a code as the condition will be checked again and again in each if block.
+To make the code efficient, we use the else block. 
+If the condition of the if block is true then the else block will be skipped. And if the condition of the if block is false then the else block will be checked and executed.
+```
+```
+#4
+Nested if and else statements:-
+Nested if and else statements are also allowed in Python. 
+if statement can also be checked inside other if statement. This conditional statement is called a nested if statement.
+In nested, the inner if condition will be checked only if the outer if condition is true and that helps to see multiple conditions to be satisfied.
+Round brackets for putting a condition in the if statement is optional. 
+```
+```
+#5 
+if, elif and else statements:-
+elif stands for if-else.
+The if-elif statement is a shortcut of if..else chain.
+If the if condition s false, then the condition inside the elif will be checked and executed.
+While using if-elif statement at the end else block is added that will be executed when none of the above if-elif statements is true.
+```
 
+```
+x=8
+r=x%2
 
+if r==0:
+    print("Even")
 
+print("OK") // As this print is not in line with the above print so this is not considered of if print park
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/6d4cafe3-4251-4c2f-b75d-afdc1796f458)
+
+```
+x=8
+r=x%2
+
+if r==0:
+    print("Even")
+    if x>5:
+        print("Yes")
+    else:
+        print("No")
+else:
+    print("Odd")
+
+print("OK")
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/2660b0a9-408c-458e-9018-06ee11e2e19d)
+
+```
+x=2
+if x==1:
+    print("One")
+elif x==2:
+    print("Two")
+elif x==3:
+    print("Three")
+else:
+    print("Wrong Input")
+```
+
+### #While Loop
+
+* In this lecture, we will learn:
+* Loops in Python language
+* What is the use of loops?
+* While loop and its implementation
+* Syntax of the while loop
+* Nested while loops in python
+* What is the 'end' parameter in python?
+
+```
+#1
+We can execute a statement multiple times, by using the loops.
+There are two types of a loop:
+1. For loop
+2. While loop
+
+In the while loop, we need a counter to count the number of times, a statement can be executed.
+We also have to put a condition in a while loop to repeat a statement until the given condition is satisfied.
+The while Loop. With the while loop, we can execute a set of statements as long as a condition is true.
+When the condition becomes false, the line immediately after the loop in the program is executed.
+The value of the counter will increase or decrease until the condition gets false.
+```
+```
+#2
+Syntax of the while loop:-
+ counter variable
+ while (condition):
+  statements;
+  incrementation/ decrementation
+
+So, there must be three things in a while loop:-
+1. Initialization
+2. Condition
+3. Increment / Decrement
+Nested while loops can also be used in Python.
+Nested while loop simply means that a loop inside another loop.
+```
+```
+#3
+To print the values in the same, we use (end=" "). The value will not come in the new line after using it.
+Passing the whitespace to the end parameter (end=' ') indicates that the end character has to be identified by whitespace and not a new line.
+```
 
 
 
