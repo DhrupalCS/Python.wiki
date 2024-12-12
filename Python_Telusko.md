@@ -1861,8 +1861,8 @@ else:
 * What is the use of loops?
 * While loop and its implementation
 * Syntax of the while loop
-* Nested while loops in python
-* What is the 'end' parameter in python?
+* Nested while loops in Python
+* What is the 'end' parameter in Python?
 
 ```
 #1
@@ -1897,6 +1897,65 @@ Nested while loop simply means that a loop inside another loop.
 To print the values in the same, we use (end=" "). The value will not come in the new line after using it.
 Passing the whitespace to the end parameter (end=' ') indicates that the end character has to be identified by whitespace and not a new line.
 ```
+
+```
+i=1
+while i<=5:
+    print("Hi")
+    j=1
+    while j<=4:
+        print("Hello")
+        j=j+1
+    i=i+1
+    # Means first check outer loop then go inside and 
+    # look of inner loop till it gets false and then 
+    # again outer 1 time and then whole inner
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/be5269d7-f966-4e17-97b0-0b3799f7ef19)
+
+```
+i=1
+while i<=5:
+    print("Hi",end="")
+    j=1
+    while j<=4:
+        print("Hello",end="")
+        j=j+1
+    i=i+1
+    print()
+    # Means first check outer loop then go inside and
+    # look of inner loop till it gets false and then
+    # again outer 1 time and then whole inner
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/c7ea67e7-512f-471d-9a7b-c4eb82badca7)
+
+```
+ i=1
+j = 1
+while i<=5:
+    print("Hi ",end="")
+    # end use to dont give a new line
+
+    while j<=4:
+        print("Hello ",end="")
+        j=j+1
+    i=i+1
+    print()
+    # Means first check outer loop then go inside and
+    # look of inner loop till it gets false and then
+    # again outer 1 time and then whole inner
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/244e4b9c-a6cc-456d-a297-e8c40a586957)
+
 
 
 
