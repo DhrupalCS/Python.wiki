@@ -2019,7 +2019,76 @@ while i<=n:
 ![image](https://github.com/user-attachments/assets/f901180b-8443-4cd5-af5b-07f2692faee3)
 
 
-### #21
+### #21 For Loop
+
+
+* In this lecture we are discussing about:
+* #1 break 
+* #2 continue
+* #3 pass 
+
+* In Python, break, continue, and pass are control flow statements that are used to
+* alter the normal flow of execution in a loop or conditional statement.
+
+```
+#1
+break: The break statement is used to terminate a loop prematurely when a certain condition is met. 
+Once the break statement is encountered inside a loop, the loop is immediately terminated and the program continues 
+with the next statement after the loop.
+
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+
+output:
+1
+2
+```
+```
+#2
+continue: The continue statement is used to skip the current iteration of a loop and move on to the next iteration, 
+without executing the remaining code in the loop for the current iteration.
+
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+output:
+1
+2
+4
+5
+```
+```
+#3
+pass: The pass statement is a placeholder statement that is used to indicate that no action should be taken. It is often used 
+as a placeholder when writing code that will be filled in later.
+
+for i in range(1, 6):
+    if i == 3:
+        pass
+    else:
+        print(i)
+
+output:
+1
+2
+4
+5
+```
+
+![image](https://github.com/user-attachments/assets/fc70b76d-b031-4c86-b6cf-2bf6b37bdf9e)
+
+![image](https://github.com/user-attachments/assets/ff2d4553-007c-4c58-aefa-1031dde3b56b)
+
+![image](https://github.com/user-attachments/assets/c0a96a3a-b03e-4f5c-9b98-59aed5264729)
+
+![image](https://github.com/user-attachments/assets/5ed11a1e-bd23-435e-80bd-ac43e95066ae)
+
+![image](https://github.com/user-attachments/assets/d0333d52-ddd0-4240-a016-352e9c5e4189)
+
 
 
 
