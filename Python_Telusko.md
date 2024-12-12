@@ -1956,6 +1956,70 @@ while i<=5:
 
 ![image](https://github.com/user-attachments/assets/244e4b9c-a6cc-456d-a297-e8c40a586957)
 
+````
+i=1
+while i<=5:
+    print("Hi ",end="")
+    # end use to dont give a new line
+    j=1
+    while j<=4:
+        print("Hello ",end="")
+        j=j+1
+    i=i+1
+    print()
+    # Means first check outer loop then go inside and
+    # look of inner loop till it gets false and then
+    # again outer 1 time and then whole inner
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/b9aa5955-6485-4ee4-8180-55b79d36da48)
+
+* Assignment
+* Q - write a code in python to print 1 to 100 and skip the number which are divisible by 3 or 5 using while loop
+
+```
+n=int(input("Enter = "))
+i=1
+
+while(i<=n):
+    if i % 3 !=0 and i % 5 !=0:
+        print(i)
+    i=i+1
+```
+* **Output**
+
+![image](https://github.com/user-attachments/assets/b3c54e94-8b93-4ce2-ae49-c8aea49b8fcf)
+
+* Q - Pattern
+```
+####
+####
+####
+####
+```
+```
+n=int(input("Enter = "))
+i=1
+
+while i<=n:
+        print("#",end="")
+        j=1
+        while j<n:
+            print("#",end="")
+            j=j+1
+
+
+        i=i+1
+        print()
+```
+
+* **Output**
+
+![image](https://github.com/user-attachments/assets/f901180b-8443-4cd5-af5b-07f2692faee3)
+
+
+### #21
 
 
 
